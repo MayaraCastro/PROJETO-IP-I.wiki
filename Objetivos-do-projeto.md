@@ -6,33 +6,33 @@ PROJETO LGMT
 
 •	Area de trabalho do adm;   
 
-o	Opcoes    
+     o	Opcoes    
 
-	Cadastrar usuário   
+           	     Cadastrar usuário   
 
 •	Premium, platinum, etc.   
 
-	Cadastros de funcionários   
+     	Cadastros de funcionários   
 
-	Cadastros de fornecedores   
+     	Cadastros de fornecedores   
 
-	Cadastros de jogos   
+     	Cadastros de jogos   
 
-	Produtos   
+     	Produtos   
 
 •	Jogos   
 
-o	Preços   
+      o	Preços   
 
-	F2p, grátis, etc   
+      	F2p, grátis, etc   
 
-o	Idade   
+      o	Idade   
 
 
 •	Aplicações   
 
 •	Outras coisas   
 
-	Balanço das transações e partes financeiras   
+     	Balanço das transações e partes financeiras   
 
 •	Sair
